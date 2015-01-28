@@ -1,6 +1,6 @@
 # Use case
 
-## Description of use case
+## Description
 Need ability to link NPI and PECOS datasets and compare against the address information on the claims in utilization data.
 
 ## Value
