@@ -1,8 +1,5 @@
 # Use case
 
-## Associated issues
-https://github.com/demand-driven-open-data/ddod-intake/issues/14
-
 ## Description of use case
 Need ability to link NPI and PECOS datasets and compare against the address information on the claims in utilization data.
 
@@ -17,3 +14,6 @@ This base level of information accuracy is a prerequisite before a patient can d
 ## Specifications
 * **Fields:** NPI number, address1, address 2, city, zip, phone, fax
 * Update frequency: quarterly or yearly
+
+## Associated issues
+https://github.com/demand-driven-open-data/ddod-intake/issues/14
