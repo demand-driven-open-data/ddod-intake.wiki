@@ -1,4 +1,5 @@
 # Use Case
+Use Case #15: Need de ident claims for utilization & quality analytics
 
 ## Description
 Need a claims dataset at patient level in order to perform utilization analytics and assess physician quality.  Examples of quality might include readmissions and misdiagnosis.  
