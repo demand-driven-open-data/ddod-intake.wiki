@@ -1,5 +1,6 @@
 ## Navigation
 * [[Wiki Home|Home]]
+* [[Use Case Template]]
 
 ## Use Cases
 * [[1: |Use-Case-1 ]] 
