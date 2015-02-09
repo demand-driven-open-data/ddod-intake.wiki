@@ -1,11 +1,13 @@
 # Use case
-Use Case #__: _____
+Use Case #4: Make VBM (Value-Based Payment Modifier) reporting for all groups publicly available
+* Status: [Issue #4](https://github.com/demand-driven-open-data/ddod-intake/issues/4)
+* Solution: 
 
 ## Description
-* _____
+* Currently a provider can only see their own metrics in QRUR reports.  So providers can't do any benchmarking and comparison across their peer groups.  
 
 ## Value
-* **Value to customer**: _____
+* **Value to customer**: Will be able to provide greater and more actionable insights to the healthcare providers.
 * **Value to industry**: _____
 * **Value to public**: _____
 
@@ -13,17 +15,24 @@ Use Case #__: _____
 * _____
 
 ## Current data and limitation
-* **Data source:** _____
+* **Data source:** Example: [Sample 2013 Quality and Resource Use Report](http://www.cms.gov/Medicare/Medicare-Fee-for-Service-Payment/PhysicianFeedbackProgram/Downloads/2013-Sample-QRUR.PDF)
+
 * **Challenge:** _______
 
 ## Specifications
-* **Fields:** _______
-* **Update frequency:** _______
-* **Joins between datasets:** _______
+* **Fields:** 
+    - Unique name + HQ address (As proxy for TIN)
+    - TIN
+    - Quality composite score
+    - Cost composite score
+* **Update frequency:**
+    - Improve lag time: Make avail in Q2, rather than Nov.  Because can’t do much in Nov for prior year.  (PQRS measures due 3/31)
+* **Joins between datasets:**
+    - Recognizing that TIN must be kept private, another unique identifier is needed for metrics in QRUR reports
 
 ## Associated issues
-https://github.com/demand-driven-open-data/ddod-intake/issues/###
+https://github.com/demand-driven-open-data/ddod-intake/issues/4
 
 ## Activity log
 * ______
-[DDOD activity log for use case #__](https://docs.google.com/spreadsheets/d/1acv8kB-HTtMxvuM7HPtMrNx6vIqjpWvjeAUCRoVS_-4/gviz/tq?gid=0&pli=1&tqx=out:html&tq=SELECT+B,%20C,%20D,%20E,%20F%20where%20A%3E0)
+
