@@ -16,6 +16,7 @@ Use Case #4: Make VBM (Value-Based Payment Modifier) reporting for all groups pu
 
 ## Current data and limitation
 * **Data source:** Example: [Sample 2013 Quality and Resource Use Report](http://www.cms.gov/Medicare/Medicare-Fee-for-Service-Payment/PhysicianFeedbackProgram/Downloads/2013-Sample-QRUR.PDF)
+[[images/composite_cost_quality_in_QRUR.png]]
 
 * **Challenge:** _______
 
