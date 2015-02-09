@@ -1,7 +1,13 @@
-Welcome to the demand-driven-open-data.github.io wiki!
+<br />
+### Purpose
 
-### Standards
-Project Open Data [Metadata Schema](https://project-open-data.cio.gov/schema/), based on [W3C's DCAT](http://www.w3.org/TR/vocab-dcat/) (Data Catalog Vocabulary) standard
+This wiki contains the detailed specifications for each of the DDOD [[use cases|https://github.com/demand-driven-open-data/ddod-intake/issues]].  It's intended to be modified by the community as needed.
+<br />
+<br />
+<br />
 
+### Reference documents
 
-<iframe  width=700 height=200 src="https://docs.google.com/spreadsheets/d/1earj0yrRiw0DMeWBrkv7OorA8FEuE8MGbRwubnTyQ2I/pubhtml?gid=0&amp;single=true&amp;widget=false&amp;headers=false&amp;range=A1%3Ag12"></iframe>
+#### Standards
+
+* The specifications for documenting datasets on open data websites, such as [data.gov](http://www.data.gov/) and [healthdata.gov](http://www.healthdata.gov/) are identified by Project Open Data [Metadata Schema](https://project-open-data.cio.gov/schema/), based on [W3C's DCAT](http://www.w3.org/TR/vocab-dcat/) (Data Catalog Vocabulary) standard
