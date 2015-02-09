@@ -1,5 +1,7 @@
 # Use case
 Use Case #14: Need ability to link NPI and PECOS datasets
+* Use case status: [Issue 14](https://github.com/demand-driven-open-data/ddod-intake/issues/14)
+* Use case solution: [[Solution 14]]
 
 ## Description
 Need ability to link NPI and PECOS datasets and compare against the address information on the claims in utilization data.
@@ -12,9 +14,12 @@ Need ability to link NPI and PECOS datasets and compare against the address info
 Publishes quality metrics and reviews on doctors for use by patients.  Also provides useful contact and background information.
 
 ## Current data and limitation
-**NPI download:** http://nppes.viva-it.com/NPI_Files.html
+**NPI** download: http://nppes.viva-it.com/NPI_Files.html.  
+**PECOS** data is not publicly available
 
-**Challenge:** It’s difficult to match across these datasets and not clear how to resolve discrepancies in addresses. Doctors don’t update their NPI listings, but CMS pays the bills and they get sent to addresses, so the claims have additional address info.
+**Challenge:** 
+* It’s difficult to match across these datasets and not clear how to resolve discrepancies in addresses. Doctors don’t update their NPI listings, but CMS pays the bills and they get sent to addresses, so the claims have additional address info.
+* An NPPES program called "Connections" via I&A (Identity & Access) System may enable 3rd parties to update NPPES and PECOS.  But it's not obvious how to sign up.
 
 ## Specifications
 * **Fields:** NPI number, address1, address 2, city, zip, phone, fax
