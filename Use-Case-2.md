@@ -1,16 +1,20 @@
 # Use case
-Use Case #__: _____
+Use Case #2: One-step process to access physician info
 
 ## Description
-* _____
+* Problem: Physician phone numbers and addresses provided by NPPES are often outdated and emails are missing. There are many companies and organizations involved in consumerization of healthcare and physician quality services. But the outdated or missing data from NPPES NPI registry results in confusion and frustration from patients. Additionally, the specialty taxonomy is often incorrect or incomplete.
+
+* Solution: (1) Ensure a minimum degree of accuracy for phone numbers, addresses, emails and specialty taxonomy. (2) Provide the dataset on a more frequent basis. (3) Provide an API service to retrieve the latest information on a physician based on search criteria, such as NPI or name.
+
 
 ## Value
+Applies to dozens of companies and organizations providing in consumerization of healthcare and physician quality services.
 * **Value to customer**: _____
 * **Value to industry**: _____
 * **Value to public**: _____
 
 ## Customer
-* _____
+* Doctor.com and any company or registry relying on NPPES data
 
 ## Current data and limitation
 * **Data source:** _____
