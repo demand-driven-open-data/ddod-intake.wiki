@@ -5,4 +5,7 @@
 
 ### Solutions
 
+* Socrata (SODA) API access for **National Downloadable File** for [Physician Compare](https://data.medicare.gov/data/physician-compare):
+  - Endpoint https://data.medicare.gov/resource/s63f-csi6.json
+  - Instructions for SQL-like query (http://dev.socrata.com/docs/queries.html), which includes aggregation capabilities.  Or just specify filter (http://dev.socrata.com/docs/filtering.html). 
 * An [API for NPPES](http://npi.io/) has been developed 2013-2014.  It has the ability to deliver data from a more complex data model in an understandable format.  However the it is not yet in production.  Perhaps Summer 2015.
