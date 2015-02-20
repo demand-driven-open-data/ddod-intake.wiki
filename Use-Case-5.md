@@ -1,16 +1,17 @@
 # Use case
-Use Case #__: _____
+Use Case #5: Consolidated, consistent medical device registry
 
 ## Description
-* _____
+* Find ways to consolidate multiple data sources when dealing with medical devices
+
 
 ## Value
-* **Value to customer**: _____
-* **Value to industry**: _____
-* **Value to public**: _____
+* **Value to customer**: Procured Health
+* **Value to industry/public**: Important to take cost out of the system.  Hospitals struggle to understand available substitutes for a given device  Similar to role as Orange Book in pharma.
+
 
 ## Customer
-* _____
+* Procured Health: Provides outcomes-driven device acquisition and management to hospitals
 
 ## Current data and limitation
 * **Data source:** _____
