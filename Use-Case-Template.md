@@ -1,5 +1,8 @@
-# Use case
-Use Case #__: _____
+## Use case summary
+* Title: _____
+* Work item: https://github.com/demand-driven-open-data/ddod-intake/issues/#
+* Activity log: [DDOD activity log for use case #5](https://docs.google.com/spreadsheets/d/1acv8kB-HTtMxvuM7HPtMrNx6vIqjpWvjeAUCRoVS_-4/gviz/tq?gid=0&pli=1&tqx=out:html&tq=SELECT B, D, E, F where A=#)
+* Solution: https://github.com/demand-driven-open-data/ddod-intake/wiki/Solution-#
 
 ## Description
 * _____
@@ -20,11 +23,3 @@ Use Case #__: _____
 * **Fields:** _______
 * **Update frequency:** _______
 * **Joins between datasets:** _______
-
-## Associated issues
-https://github.com/demand-driven-open-data/ddod-intake/issues/###
-
-## Activity log
-* ______
-[DDOD activity log for use case #__](https://docs.google.com/spreadsheets/d/1acv8kB-HTtMxvuM7HPtMrNx6vIqjpWvjeAUCRoVS_-4/gviz/tq?gid=0&pli=1&tqx=out:html&tq=SELECT%20A,%20B,%20C,%20D,%20E,%20F%20where%20A%3E0)  (Hint: Filter query by use case #)
-
