@@ -2,7 +2,8 @@
 Use Case #5: Consolidated, consistent medical device registry
 
 ## Description
-* Find ways to consolidate multiple data sources when dealing with medical devices
+* Find ways to consolidate multiple data sources (MDR, PMA, 510k downloads) in order to build a list of all marketed medical devices
+* Currently this is possible only via FOIA requests.  There have already been multiple requests for this data at regular refresh intervals.
 
 
 ## Value
@@ -14,18 +15,34 @@ Use Case #5: Consolidated, consistent medical device registry
 * Procured Health: Provides outcomes-driven device acquisition and management to hospitals
 
 ## Current data and limitation
-* **Data source:** _____
-* **Challenge:** _______
+* **Data source:** MDR database, 510k and PMA downloads
+* **Challenges:** 
+    - A single marketed product often has multiple 510ks
+    - A PMA might represent multiple marketed products over the course of the evolution of the device
+    - 510k and PMA downloads only include class II and III devices, omitting class I
+    
+
 
 ## Specifications
-* **Fields:** _______
-* **Update frequency:** _______
+* **Access method:** FDA already has an **internal** database (that can be queried via FOIA request) of "registered devices" that de-dupes all data sources and includes class I devices.  Provide either:
+   - Download files in CVS format, refreshed monthly
+   - API, perhaps via OpenFDA
+* **Fields:**
+   - All identifying fields: FEI, UDI, 510K #, PMA #
+       - Ideally provide UDI as soon as it's available, since it will help hospitals cross-ref devices much more accurately
+   - reg_key
+   - own_op_num (FK to the owner/operator file)
+   - submission_nbr (filing num)
+   - product_code (3 digit code -- see the FDA’s product code download)
+   - pref_name
+   - prop_name (product name)
+   - description
+* **Update frequency:** Monthly
 * **Joins between datasets:** _______
 
 ## Associated issues
-https://github.com/demand-driven-open-data/ddod-intake/issues/###
+https://github.com/demand-driven-open-data/ddod-intake/issues/5
 
 ## Activity log
 * ______
 [DDOD activity log for use case #__](https://docs.google.com/spreadsheets/d/1acv8kB-HTtMxvuM7HPtMrNx6vIqjpWvjeAUCRoVS_-4/gviz/tq?gid=0&pli=1&tqx=out:html&tq=SELECT+B,%20C,%20D,%20E,%20F%20where%20A%3E0)
-
