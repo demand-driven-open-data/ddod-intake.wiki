@@ -1,5 +1,7 @@
-# Use case
-Use Case #5: Consolidated, consistent medical device registry
+## Use case summary
+* Title: Consolidated, consistent list of marketed medical devices
+* Work item: https://github.com/demand-driven-open-data/ddod-intake/issues/5
+* Activity log: [DDOD activity log for use case #5](https://docs.google.com/spreadsheets/d/1acv8kB-HTtMxvuM7HPtMrNx6vIqjpWvjeAUCRoVS_-4/gviz/tq?gid=0&pli=1&tqx=out:html&tq=SELECT B, D, E, F where A=5)
 
 ## Description
 * Find ways to consolidate multiple data sources (MDR, PMA, 510k downloads) in order to build a list of all marketed medical devices
@@ -40,9 +42,4 @@ Use Case #5: Consolidated, consistent medical device registry
 * **Update frequency:** Monthly
 * **Joins between datasets:** _______
 
-## Associated issues
-https://github.com/demand-driven-open-data/ddod-intake/issues/5
 
-## Activity log
-* ______
-[DDOD activity log for use case #__](https://docs.google.com/spreadsheets/d/1acv8kB-HTtMxvuM7HPtMrNx6vIqjpWvjeAUCRoVS_-4/gviz/tq?gid=0&pli=1&tqx=out:html&tq=SELECT+B,%20C,%20D,%20E,%20F%20where%20A%3E0)
