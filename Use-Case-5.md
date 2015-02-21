@@ -3,13 +3,14 @@
 * Work item: https://github.com/demand-driven-open-data/ddod-intake/issues/5
 * Activity log: [DDOD activity log for use case #5](https://docs.google.com/spreadsheets/d/1acv8kB-HTtMxvuM7HPtMrNx6vIqjpWvjeAUCRoVS_-4/gviz/tq?gid=0&pli=1&tqx=out:html&tq=SELECT B, D, E, F where A=5)
 
+
 ## Description
 * Find ways to consolidate multiple data sources (MDR, PMA, 510k downloads) in order to build a list of all marketed medical devices
 * Currently this is possible only via FOIA requests.  There have already been multiple requests for this data at regular refresh intervals.
 
 
 ## Value
-* **Value to customer**: Procured Health
+* **Value to customer**: Needed for core services on medical device insights provided to hospitals
 * **Value to industry/public**: Important to take cost out of the system.  Hospitals struggle to understand available substitutes for a given device  Similar to role as Orange Book in pharma.
 
 
