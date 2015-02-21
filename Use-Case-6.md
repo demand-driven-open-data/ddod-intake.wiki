@@ -4,7 +4,12 @@
 * Activity log: [DDOD activity log for use case #5](https://docs.google.com/spreadsheets/d/1acv8kB-HTtMxvuM7HPtMrNx6vIqjpWvjeAUCRoVS_-4/gviz/tq?gid=0&pli=1&tqx=out:html&tq=SELECT B, D, E, F where A=6)
 
 ## Description
-* Need a single, consolidated source for medical device recalls
+* Need "single source of truth" for medical device recalls, rather than trying to reconcile between the two data sources.
+* Solution alternative #1: Provide single, consolidated source
+* Solution alternative #2: Enable exact linking:
+    - Provide unique recall ID to link data from these two sources.  
+    - Provide standardized, consistent product name or registered device key (such as PMA # or 510(k) #)
+
 
 ## Value
 * **Value to customer**: Helps hospitals catch devices in their inventory that have been recalled and prevent them from buying potentially unsafe ones.  Also, suggests equivalent or substitute products as replacements.
@@ -15,13 +20,36 @@
 * Procured Health: Provides outcomes-driven device acquisition and management to hospitals
 
 ## Current data and limitation
-* **Data source:** _____
-* **Challenge:** _______
+
+### Data source #1
+* **Data source:** [Enforcement Reports](http://www.fda.gov/Safety/Recalls/EnforcementReports/default.htm) (weekly, incremental, XML feed)
+* **Challenges:**
+   - Available via OpenFDA API, but the "Beta" disclaimer makes it risky to commercially rely on
+   - OpoenFDA provides the same fields as the 
+   - Enforcement Report (both downloadable CSV and via OpenFDA) lack links to the MDR database
+
+### Data source #2
+* **Data source:** [MDR](http://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfRES/res.cfm) database (search & scrape via HTML)
+* **Challenges:**  
+    - No way to download Medical Device Recalls data in batch, so paginated HTML must be scraped from site.  That's a fragile and inefficient process.
+    - MDR is available as XML download, but only history only goes back to June 2012.  Earlier history is valuable
+    
+
+### Overall Problem
+* Data is inconsistent and difficult to reconcile between the 2 sources.  Need "single source of truth".
+* Solution: 
+    - Provide unique recall ID to link data from these two sources.  
+    - Provide standardized, consistent product name or registered device key (such as PMA # or 510(k) #)
+    - Though both datasets use a "z-number" as an identifier, the URL for the MDR recall page has a different ID number which is not the z-number.  There's no unique key that maps the two.  
+        
+ 
 
 ## Specifications
 * **Fields:** _______
 * **Update frequency:** _______
 * **Joins between datasets:** _______
+* Remove "Beta" disclaimer from OpenFDA API.  Or at least specify a target data for this to happen.
+
 
 ## Associated issues
 https://github.com/demand-driven-open-data/ddod-intake/issues/###
