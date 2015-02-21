@@ -45,15 +45,14 @@
  
 
 ## Specifications
-* **Fields:** _______
-* **Update frequency:** _______
+* **Fields:** 
+   - Unique recall ID to link data between these 2 data sources
+   - Provide standardized, consistent product name or registered device key (such as PMA # or 510k #)
+   - "Recall Number", "Recall Event ID"
+   - z-number
+* **Update frequency:** Weekly, same as existing Enforcement Reports
 * **Joins between datasets:** _______
-* Remove "Beta" disclaimer from OpenFDA API.  Or at least specify a target data for this to happen.
+* **Procedural:** Remove "Beta" disclaimer from OpenFDA API.  Or at least specify a target data for this to happen.
+* **Lag time:** Specify how long it takes a recall that has been reported to the FDA to be shared via the enforcement report
+* **Time frame / history:** Make all history available, if possible.  Now only back to June 2012.
 
-
-## Associated issues
-https://github.com/demand-driven-open-data/ddod-intake/issues/###
-
-## Activity log
-* ______
-[DDOD activity log for use case #__](https://docs.google.com/spreadsheets/d/1acv8kB-HTtMxvuM7HPtMrNx6vIqjpWvjeAUCRoVS_-4/gviz/tq?gid=0&pli=1&tqx=out:html&tq=SELECT+B,%20C,%20D,%20E,%20F%20where%20A%3E0)
