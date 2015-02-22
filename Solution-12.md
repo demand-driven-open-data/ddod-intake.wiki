@@ -17,5 +17,6 @@
 
 * Limitations:
    - There's no way to query for all seizures in CDRH.  You have to navigate to each of 200 OAI records.
+      - The planned "Smart Search" feature may allow for this capability, but there's no firm delivery date.  Perhaps in 2016.
    - It doesn't specify the number of devices actually seized, only the number of seizure events.
    - The original request was to identify devices **turned in**, not specifically seized
