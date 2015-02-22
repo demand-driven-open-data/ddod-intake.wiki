@@ -14,3 +14,8 @@
      - An example [Establishment Profile with OAI decision](http://govdashboard.fda.gov/public/dashboards?id=132&t[132][FEI%20Number][o]=equal&t[132][FEI%20Number][v][0]=3001451326&t[132][FEI%20Number][ddf]=1&bc=143,148,132)
      - Note that in 2013, there were < 200 OAI inspection indications for CDRH (medical devices)
    - Look for "Compliance Actions" counts for: Warning Letters, Injunctions, Seizures
+
+* Limitations:
+   - There's no way to query for all seizures in CDRH.  You have to navigate to each of 200 OAI records.
+   - It doesn't specify the number of devices actually seized, only the number of seizure events.
+   - The original request was to identify devices **turned in**, not specifically seized
