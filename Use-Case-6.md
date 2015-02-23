@@ -1,7 +1,7 @@
 ## Use case summary
 * Title: Consolidated reporting of medical device recalls
 * Work item: https://github.com/demand-driven-open-data/ddod-intake/issues/6
-* Activity log: [DDOD activity log for use case #5](https://docs.google.com/spreadsheets/d/1acv8kB-HTtMxvuM7HPtMrNx6vIqjpWvjeAUCRoVS_-4/gviz/tq?gid=0&pli=1&tqx=out:html&tq=SELECT B, D, E, F where A=6)
+* Activity log: [DDOD activity log for use case #6](https://docs.google.com/spreadsheets/d/1acv8kB-HTtMxvuM7HPtMrNx6vIqjpWvjeAUCRoVS_-4/gviz/tq?gid=0&pli=1&tqx=out:html&tq=SELECT B, D, E, F where A=6 order by B)
 
 ## Description
 * Need "single source of truth" for medical device recalls, rather than trying to reconcile between the two data sources.
