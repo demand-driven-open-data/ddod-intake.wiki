@@ -30,7 +30,8 @@
    - Enforcement Report (both downloadable CSV and via OpenFDA) lack links to the Recall database
 
 ### Data source #2
-* **Data source:** [Recall](http://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfRES/res.cfm) database (search & scrape via HTML)
+* **Data source:** [Medical Device Recalls](http://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfRES/res.cfm) database (search & scrape via HTML)
+    - (Caution: To avoid confusion, refer to the "Medical Device Recalls" system as the **Recall** database.  Don't use "MDR", which references Medical Device Reporting for adverse events.)
 * **Challenges:**  
     - Medical Device Recalls can be downloaded as XLS or CSV files, but **only 500 records** can be downloaded per file.
     - The alternative is **scraping** paginated HTML on the website, but that's a fragile and inefficient process.
