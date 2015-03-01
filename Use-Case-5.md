@@ -5,7 +5,7 @@
 
 
 ## Description
-* Find ways to consolidate multiple data sources (MDR, PMA, 510(k), registration and listing datasets) in order to build a list of all marketed medical devices
+* Find ways to consolidate multiple data sources (MDR, PMA, 510(k), R&L) in order to build a list of all marketed medical devices
 * Currently this is possible only via FOIA requests.  There have already been multiple requests for this data at regular refresh intervals.
 
 
@@ -18,7 +18,7 @@
 * Procured Health: Provides outcomes-driven device acquisition and management to hospitals
 
 ## Current data and limitation
-* **Data source:** PMA, 510(k), registration and listing datasets
+* **Data source:** PMA, 510(k), R&L (Registration and Listing datasets)
 * **Challenges:** 
     - A single marketed product often has multiple 510(k)s
     - A PMA might represent multiple marketed products over the course of the evolution of the device
