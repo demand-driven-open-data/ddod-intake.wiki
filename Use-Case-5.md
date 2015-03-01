@@ -5,7 +5,7 @@
 
 
 ## Description
-* Find ways to consolidate multiple data sources (MDR, PMA, 510k downloads) in order to build a list of all marketed medical devices
+* Find ways to consolidate multiple data sources (MDR, PMA, 510(k), registration and listing datasets) in order to build a list of all marketed medical devices
 * Currently this is possible only via FOIA requests.  There have already been multiple requests for this data at regular refresh intervals.
 
 
@@ -18,11 +18,11 @@
 * Procured Health: Provides outcomes-driven device acquisition and management to hospitals
 
 ## Current data and limitation
-* **Data source:** MDR database, 510k and PMA downloads
+* **Data source:** PMA, 510(k), registration and listing datasets
 * **Challenges:** 
-    - A single marketed product often has multiple 510ks
+    - A single marketed product often has multiple 510(k)s
     - A PMA might represent multiple marketed products over the course of the evolution of the device
-    - 510k and PMA downloads only include class II and III devices, omitting class I
+    - 510(k) and PMA downloads only include class II and III devices, omitting class I
     
 
 
@@ -31,7 +31,7 @@
    - Download files in CVS format, refreshed monthly
    - API, perhaps via OpenFDA
 * **Fields:**
-   - All identifying fields: FEI, UDI, 510K #, PMA #
+   - All identifying fields: FEI, UDI, 510(k) #, PMA #
        - Ideally provide UDI as soon as it's available, since it will help hospitals cross-ref devices much more accurately
    - reg_key
    - own_op_num (FK to the owner/operator file)
