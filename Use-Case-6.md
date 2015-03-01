@@ -27,13 +27,14 @@
 * **Challenges:**
    - Available via OpenFDA API, but the "Beta" disclaimer makes it risky to commercially rely on
    - OpoenFDA provides the same fields as the 
-   - Enforcement Report (both downloadable CSV and via OpenFDA) lack links to the MDR database
+   - Enforcement Report (both downloadable CSV and via OpenFDA) lack links to the Recall database
 
 ### Data source #2
-* **Data source:** [MDR](http://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfRES/res.cfm) database (search & scrape via HTML)
+* **Data source:** [Recall](http://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfRES/res.cfm) database (search & scrape via HTML)
 * **Challenges:**  
-    - No way to download Medical Device Recalls data in batch, so paginated HTML must be scraped from site.  That's a fragile and inefficient process.
-    - MDR is available as XML download, but only history only goes back to June 2012.  Earlier history is valuable
+    - Medical Device Recalls can be downloaded as XLS or CSV files, but **only 500 records** can be downloaded per file.
+    - The alternative is **scraping** paginated HTML on the website, but that's a fragile and inefficient process.
+    - The recall history only goes back to **November 2002**.  Earlier history is valuable.
     
 
 ### Overall Problem
@@ -41,7 +42,7 @@
 * Solution: 
     - Provide unique recall ID to link data from these two sources.  
     - Provide standardized, consistent product name or registered device key (such as PMA # or 510(k) #)
-    - Though both datasets use a "z-number" as an identifier, the URL for the MDR recall page has a different ID number which is not the z-number.  There's no unique key that maps the two.  
+    - Though both datasets use a "z-number" as an identifier, the URL for the recall page has a different ID number which is not the z-number.  There's no unique key that maps the two.  
         
  
 
@@ -54,6 +55,8 @@
 * **Update frequency:** Weekly, same as existing Enforcement Reports
 * **Joins between datasets:** _______
 * **Procedural:** Remove "Beta" disclaimer from OpenFDA API.  Or at least specify a target data for this to happen.
-* **Lag time:** Specify how long it takes a recall that has been reported to the FDA to be shared via the enforcement report
+* **Lag time:** 
+    - Specify how long it takes a recall that has been reported to the FDA to be shared via the enforcement report.
+    - Or eliminate the lag by posting the recall immediately once it has been reported to the FDA 
 * **Time frame / history:** Make all history available, if possible.  Now only back to June 2012.
 
