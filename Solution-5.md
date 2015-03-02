@@ -37,9 +37,3 @@ Solution #2:
    - Include owners of 510(k)s and PMAs
    - Exclude PMA or 510(k) contract manufacturers and sterilizers or foreign private label distributors, because that information is considered company confidential and non-releasable data per 21 CFR 807.37.
 
-
-### Identified issues
-
-
-### Solutions
-
