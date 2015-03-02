@@ -2,6 +2,7 @@
 * Title: Consolidated registry of marketed medical devices
 * Work item: https://github.com/demand-driven-open-data/ddod-intake/issues/5
 * Activity log: [DDOD activity log for use case #5](https://docs.google.com/spreadsheets/d/1acv8kB-HTtMxvuM7HPtMrNx6vIqjpWvjeAUCRoVS_-4/gviz/tq?gid=0&pli=1&tqx=out:html&tq=SELECT B, D, E, F where A=5 order by B)
+* Solution: https://github.com/demand-driven-open-data/ddod-intake/wiki/Solution-5
 
 
 ## Description
