@@ -1,5 +1,8 @@
-# Use case
-Use Case #7: NDI (National Death Index) for linking on outcomes research
+## Use case summary
+* Title: NDI (National Death Index) for linking on outcomes research
+* Work item: https://github.com/demand-driven-open-data/ddod-intake/issues/7
+* Activity log: [DDOD activity log for use case #5](https://docs.google.com/spreadsheets/d/1acv8kB-HTtMxvuM7HPtMrNx6vIqjpWvjeAUCRoVS_-4/gviz/tq?gid=0&pli=1&tqx=out:html&tq=SELECT B, D, E, F where A=7)
+* Solution: https://github.com/demand-driven-open-data/ddod-intake/wiki/Solution-7
 
 ## Description
 * PCORnet funded outcomes research often relies on NDI for mortality events not captured within the medical system
