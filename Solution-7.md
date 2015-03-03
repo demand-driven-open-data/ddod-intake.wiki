@@ -8,3 +8,7 @@
 * NAPHSIS (National Association for Public Health Statistics and Information
 Systems) published a paper "Strategies for Improving the Timeliness of Vital Statistics": http://www.naphsis.org/Documents/NAPHSIS_Timeliness%20Report_Digital%20(1).pdf
    - It includes the data flow, factors that cause delays, and short-term and long term strategies for addressing the challenges
+
+#### Potential workaround
+* For use cases with a limited geography, it might make sense to try working directly with relevant jurisdictions.
+   - There are 57 jurisdictions for vital statistics: 50 states, 5 territories (Puerto Rico, U.S. Virgin Islands, Guam, American Samoa, and the Northern Mariana Islands), District of Columbia, New York City.   
