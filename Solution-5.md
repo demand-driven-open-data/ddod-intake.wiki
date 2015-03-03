@@ -23,6 +23,7 @@
 
 Solution #1:
 * Access method: API via openFDA.gov
+    - Goal is for CDRH portion of openFDA to move out of Beta phase into production by end-of-year 2015 (per Ann Ferriter)
 * Target release date: Before June 2015
 * Data source: System of record is Device Registration and Listing Module (DRLM), which is part of the FDA Unified Registration and Listing System (FURLS)
 * Fields: Will include 510(k) and PMA numbers
