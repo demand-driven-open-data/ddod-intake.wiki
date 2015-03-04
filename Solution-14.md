@@ -5,9 +5,8 @@
 * PECOS data is more up to date than NPPES.  It must be updated at minimum every 5 years, although in reality gets updated much more often, due to it's functional nature. 
 
 ### Solutions
+* [Medicare Individual Provider List](https://data.cms.gov/dataset/Medicare-Individual-Provider-List/u8u9-2upx)
+   - Description for Medicare Individual Provider List: 
+`In an effort to prepare the prescribers and Part D sponsors for the December 1, 2015, enforcement date, CMS is making available an enrollment file that identifies physician and eligible professional who are enrolled in Medicare in an approved or opt out status. The file contains production data but is considered a test file since the Part D prescriber enrollment requirement is not yet applicable. An updated enrollment file will be generated every two weeks and continue through the December 1, 2015 enforcement date. The file displays provider eligibility as of and after November 1, 2014 (i.e., currently enrolled, new approvals, or changes from opt-out to enrolled as of November 1, 2014). Any inactive providers or periods of inactivity for existing providers prior to November 1, 2014, will not be displayed on the enrollment file. However, any enrollments that become inactive after November 1, 2014, will be on the file with its respective end dates for that given provider. For opted out providers, the opt out flag will display a Y/N (Yes/No) value to indicate the periods the provider was opted out of Medicare. The file will include the provider’s: •	National Provider Identifier (NPI); • First and Last Name; •	Effective and End Dates; and •	Opt Out Flag`
 
-#### Authorized Surrogate Program
 
-* NPPES has an Authorized Surrogate program, where a 3rd party can request to work on behalf of a provider as a surrogate.  
-    - The recent updates I&A (Identity & Access) System enable streamlined access to NPPES, PECOS, and HITECH/EHR.  _[Source: https://nppes.cms.hhs.gov/IAWebContent/Quick_Reference_Guide.pdf]_ 
-    - Called "Connections", the surrogate program at NPPES, which is basically a way for 3rd party business managers to update a providers NPI listing.  By becoming an authorized surrogate, put the certification into my TOS which all doctors sign, and then add a free service to have allow the doctor a single button to 'send to NPPES' after they've updated their info. _[Source: Reed Mollins at Doctor.com]_ 
