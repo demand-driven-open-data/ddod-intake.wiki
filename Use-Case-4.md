@@ -4,7 +4,8 @@ Use Case #4: Make VBM (Value-Based Payment Modifier) reporting for all groups pu
 * Solution: 
 
 ## Description
-* Currently a provider can only see their own metrics in QRUR reports.  So providers can't do any benchmarking and comparison across their peer groups.  
+* Currently a provider can only see their own metrics in QRUR reports.  So providers can't do any benchmarking and comparison across their peer groups.
+* It is also helpful to understand, which providers are absent.  In other words, for providers who are eligible for MU which ones didn't submit
 
 ## Value
 * **Value to customer**: Will be able to provide greater and more actionable insights to the healthcare providers.
