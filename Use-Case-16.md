@@ -1,5 +1,10 @@
 # Use case
-Use Case #16: 3rd party updating of NPPES
+Use Case #16:
+
+* Title: 3rd party updating of NPPES
+* Work item: https://github.com/demand-driven-open-data/ddod-intake/issues/16
+* Activity log: [DDOD activity log for use case](https://docs.google.com/spreadsheets/d/1acv8kB-HTtMxvuM7HPtMrNx6vIqjpWvjeAUCRoVS_-4/gviz/tq?gid=0&pli=1&tqx=out:html&tq=SELECT B, D, E, F where A=16)
+* Solution: https://github.com/demand-driven-open-data/ddod-intake/wiki/Solution-16
 
 ## Description
 1. I&A credential setup is not clear.  After the initial account creation, there is zero explanation on next steps (and the video about surrogates and connections is that dead link i shared in my last note).
@@ -12,7 +17,7 @@ Use Case #16: 3rd party updating of NPPES
 * **Value to public**: _____
 
 ## Customer
-* _____
+* Doctor.com
 
 ## Current data and limitation
 * **Data source:** _____
@@ -22,10 +27,3 @@ Use Case #16: 3rd party updating of NPPES
 * **Fields:** _______
 * **Update frequency:** _______
 * **Joins between datasets:** _______
-
-## Associated issues
-https://github.com/demand-driven-open-data/ddod-intake/issues/16
-
-## Activity log
-* ______
-[DDOD activity log for use case #16](https://docs.google.com/spreadsheets/d/1acv8kB-HTtMxvuM7HPtMrNx6vIqjpWvjeAUCRoVS_-4/gviz/tq?gid=0&pli=1&tqx=out:html&tq=SELECT%20A,%20B,%20C,%20D,%20E,%20F%20where%20A%3D16)  (Hint: Filter query by use case #)
