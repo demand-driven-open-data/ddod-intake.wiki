@@ -5,29 +5,38 @@
 * Solution: https://github.com/demand-driven-open-data/ddod-intake/wiki/Solution-3
 
 ## Description
-* On Value-Based Payment Modifier (VBM) reporting, provide the quality composite and cost composite scores by group (as identified by name and headquarters location and 1:1 with tax ID) for each performance year.  Provide for all groups.  Currently, these scores are only available within each group's private QRUR report. 
+* Need for greater granularity in PQRS published benchmarks.  The benchmarks are currently derived from the aggregation of quality data submitted through multiple data collection methods, but it would be helpful if in addition the data from each collection method were used to calculate separate benchmarks for that collection method (e.g. set of benchmarks for data collected through GPRO registry, set of benchmarks for data collected through individual EP registry, CMS claims, etc.). 
+
+* It is also helpful to understand, which providers are absent.  In other words, for providers who are eligible for MU which ones didn't submit
+
 
 ## Value
-* **Value to customer**: Important to deliver insights for provider customers and assist in MU attestation.
-* **Value to industry/public**: 
-   - Greater transparency to provider quality and cost rankings is valuable for consumer choice.
-   - Provide earlier and greater visibility into metrics.  Added value of peer pressure.
+* **Value to customer**: Will be able to provide greater and more actionable insights to the healthcare providers.
+* **Value to industry/public**: The value of this is to enable additional insights into the relative data quality and measure performance of different data collection methods, thereby improving our understanding of how to more accurately and effectively measure care delivery and patient safety risks.  
+- Reduces providers’ administrative costs.  
+- Leaves more time and resources to patient care
+- Impact: Decide which method of reporting to choose
 
 ## Customer
 * SA Ignite
 
 ## Current data and limitation
-* **Data source:** SRUR (Quality and Resource Use Report)
-* **Challenge:** Scatter plot along cost composite and quality composite metrics shows 1200 blue dots representing groups.  But source data for the plots isn't provided, making it impossible to do analytics against peers and other factors.  
+* **Data source:** [Prior Year “PQRS Measures” Benchmarks](http://www.cms.gov/Medicare/Medicare-Fee-for-Service-Payment/PhysicianFeedbackProgram/Downloads/PY2014-Prior-Year-Benchmarks.PDF)
+* **Challenge:** Aggregates across all reporting methods (Claims, Registry, EHR, Measures Group, GPRO Web Interface), but there's no source data to enable drill down. 
 
 ## Specifications
 
 * **Fields:** 
-   - TIN (pseudo-id)
-   - Performance year
-   - Standardized Quality composite score -- QCS Based on national level
-   - Average Quality composite score -- QCS Based on individual score (Needs to be added)
-   - Cost composite score
+   - Measure name
+   - PQRS #
+   - NQF # (opt)
+   - CMS eMeasure # (opt)
+   - mean
+   - standard dev
+   - performance year
+
+* **Format:** 
+   - CSV format via download or API, rather than PDF
 
 * **Update frequency:** 
    - Make avail in Q2, rather than Nov.  Because can’t do much in Nov for prior year.  (PQRS measures due 3/31)
