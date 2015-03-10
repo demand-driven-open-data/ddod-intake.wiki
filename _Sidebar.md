@@ -1,6 +1,7 @@
 ## Navigation
 * [[Wiki Home|Home]]
 * [[Use Case Template]]
+* [[Solution Template]]
 
 ## Use Cases
 * [[1: Centralized method to retrieve Medicare pricing by CPT|Use-Case-1 ]] 
@@ -19,3 +20,4 @@
 * [[14: NPPES-PECOS consistency|Use-Case-14]] 
 * [[15: De-ident claims for utilization & quality|Use-Case-15]] 
 * [[16: 3rd party updating of NPPES|Use-Case-16]]
+
