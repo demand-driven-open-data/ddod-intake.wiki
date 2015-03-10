@@ -3,15 +3,27 @@
 
 This wiki contains the detailed specifications for each of the DDOD [[use cases|https://github.com/demand-driven-open-data/ddod-intake/issues]].  It's intended to be modified by the community as needed.
 <br />
-### Process
 
-The progress of each use case is measured in terms of a predefined list of [progress milestones](https://docs.google.com/spreadsheets/d/1dEMOAseFOC1b_z4u13_Gorg-ftnUDq3RfOLMdxcSkqE/pubhtml?gid=0&single=true). 
+### Use Cases
+* [[1: Centralized method to retrieve Medicare pricing by CPT|Use-Case-1 ]] 
+* [[2: One step process to access physician info|Use-Case-2 ]] 
+* [[3: Greater granularity in PQRS published benchmarks|Use-Case-3 ]] 
+* [[4: MU VBM/QRUR reporting|Use-Case-4]]
+* [[5: Consolidated registry of marketed medical devices|Use-Case-5 ]] 
+* [[6: Consolidated reporting of medical device recalls|Use-Case-6 ]] 
+* [[7: Nat'l Death Registry for outcomes research|Use-Case-7 ]] 
+* [[8: CDC surveillance for population health|Use-Case-8 ]] 
+* [[9: CMS - Graduate Medical Education (GME)|Use-Case-9 ]] 
+* [[10: CDC - Outbreaks reported by week|Use-Case-10]] 
+* [[11: CDC - Cruise ship outbreaks|Use-Case-11]] 
+* [[12: FDA - Recalled products actually turned in|Use-Case-12]] 
+* [[13: FDA - Warning letters in data format|Use-Case-13]] 
+* [[14: NPPES-PECOS consistency|Use-Case-14]] 
+* [[15: De-ident claims for utilization & quality|Use-Case-15]] 
+* [[16: 3rd party updating of NPPES|Use-Case-16]]
 
 
-<br />
-<br />
-### Reference documents
+### Reference
+* [[Use Case Template]]
+* [[Solution Template]]
 
-#### Standards
-
-* The specifications for documenting datasets on open data websites, such as [data.gov](http://www.data.gov/) and [healthdata.gov](http://www.healthdata.gov/) are identified by Project Open Data [Metadata Schema](https://project-open-data.cio.gov/schema/), based on [W3C's DCAT](http://www.w3.org/TR/vocab-dcat/) (Data Catalog Vocabulary) standard
