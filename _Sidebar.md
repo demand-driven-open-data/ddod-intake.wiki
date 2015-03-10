@@ -1,23 +1,4 @@
 ## Navigation
-* [[Wiki Home|Home]]
+* [[Home & Table of Contents|Home]]
 * [[Use Case Template]]
 * [[Solution Template]]
-
-## Use Cases
-* [[1: Centralized method to retrieve Medicare pricing by CPT|Use-Case-1 ]] 
-* [[2: One step process to access physician info|Use-Case-2 ]] 
-* [[3: Greater granularity in PQRS published benchmarks|Use-Case-3 ]] 
-* [[4: MU VBM/QRUR reporting|Use-Case-4]]
-* [[5: Consolidated registry of marketed medical devices|Use-Case-5 ]] 
-* [[6: Consolidated reporting of medical device recalls|Use-Case-6 ]] 
-* [[7: Nat'l Death Registry for outcomes research|Use-Case-7 ]] 
-* [[8: CDC surveillance for population health|Use-Case-8 ]] 
-* [[9: CMS - Graduate Medical Education (GME)|Use-Case-9 ]] 
-* [[10: CDC - Outbreaks reported by week|Use-Case-10]] 
-* [[11: CDC - Cruise ship outbreaks|Use-Case-11]] 
-* [[12: FDA - Recalled products actually turned in|Use-Case-12]] 
-* [[13: FDA - Warning letters in data format|Use-Case-13]] 
-* [[14: NPPES-PECOS consistency|Use-Case-14]] 
-* [[15: De-ident claims for utilization & quality|Use-Case-15]] 
-* [[16: 3rd party updating of NPPES|Use-Case-16]]
-
