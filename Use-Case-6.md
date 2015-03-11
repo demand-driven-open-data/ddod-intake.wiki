@@ -26,7 +26,7 @@
 * **Data source:** [Enforcement Reports](http://www.fda.gov/Safety/Recalls/EnforcementReports/default.htm) (weekly, incremental, XML feed)
 * **Challenges:**
    - Available via OpenFDA API, but the "Beta" disclaimer makes it risky to commercially rely on
-   - OpoenFDA provides the same fields as the 
+   - OpenFDA provides the same fields as the 
    - Enforcement Report (both downloadable CSV and via OpenFDA) lack links to the Recall database
 
 ### Data source #2
