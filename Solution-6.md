@@ -9,16 +9,6 @@
    - Eventually, Enforcement Reports will be auto-generated from RES on a more frequent basis
 
 
-
-### Main challenges
-* ____
-* ____
-
-### Immediate solution / workaround
-* ____
-* ____
-
-
 ### Short-term Recommendation #1
 * Until auto-publication interface is available, use the following steps
 * Start with Enforcement Reports and pull list of recalls
