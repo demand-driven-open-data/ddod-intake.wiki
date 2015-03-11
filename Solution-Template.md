@@ -1,6 +1,6 @@
 ## Solution summary
 * Title: _____
-* Use case: https://github.com/demand-driven-open-data/ddod-intake/wiki/Solution-#
+* Use case: https://github.com/demand-driven-open-data/ddod-intake/wiki/Use-Case-#
 
 
 ### Main challenges
