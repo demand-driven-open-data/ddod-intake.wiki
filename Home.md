@@ -21,9 +21,12 @@ This wiki contains the detailed specifications for each of the DDOD [[use cases|
 * [[14: NPPES-PECOS consistency|Use-Case-14]] 
 * [[15: De-ident claims for utilization & quality|Use-Case-15]] 
 * [[16: 3rd party updating of NPPES|Use-Case-16]]
+* [[17: Use cases from Matter health tech incubator|Use-Case-17]]
+* [[18: ACF reporting use case|Use-Case-18]]
+* [[19: Leakage reduction owner HHS-CMS|Use-Case-19]]
+* [[20: NPI-TIN mapping for Meaningful Use reporting|Use-Case-20]]
 
 
 ### Reference
 * [[Use Case Template]]
 * [[Solution Template]]
-
