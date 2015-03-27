@@ -24,6 +24,13 @@
 * Instructions to submit a FOI request can be found here: http://www.fda.gov/RegulatoryInformation/FOI/HowtoMakeaFOIARequest/default.htm
 
 
+### Short-term Recommendation #3
+* In relation to the long term solution outlined below...  (Details still need to be worked out with the data owners)
+   - Consider getting involved with pre-release validation  
+   - Consider requesting information about future data model and other specifications  
+   - Consider requesting to be updated if release schedules or delivery status change
+
+
 
 ### Long term solution
 * Solution: Auto-Publication of recall records
