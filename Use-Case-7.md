@@ -16,6 +16,13 @@ maintenance dose of aspirin for secondary prevention of coronary artery disease 
 
 ## Customer
 * PCORnet CDRN [CAPriCORN](http://www.pcori.org/research-results/2013/chicago-area-patient-centered-outcomes-research-network-capricorn) 
+* Others involved in conversation
+   - Abel Kho at Northwestern University
+   - Lesley Curtis at Duke University
+   - Maryan Zirkle at PCORI
+   - Christine Dymek at HHS/ASPE
+   - Delton Atkinson, Director at NCHS Division of Vital Statistics
+   - Paula Braun, Entrepreneur-in-Residence at CDC
 
 ## Current data and limitation
 * **Data source:** NDI is a program of NCHS (National Center for Health and Statistics) out of CDC
