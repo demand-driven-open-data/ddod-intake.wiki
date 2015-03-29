@@ -25,6 +25,10 @@ This wiki contains the detailed specifications for each of the DDOD [[use cases|
 * [[18: ACF reporting use case|Use-Case-18]]
 * [[19: Leakage reduction owner HHS-CMS|Use-Case-19]]
 * [[20: NPI-TIN mapping for Meaningful Use reporting|Use-Case-20]]
+* [[21: healthcare.gov + NPPES + HPOES provider health plan network status|Use-Case-21]]
+* [[22: National Practitioner Data Bank online lookup tool|Use-Case-22]]
+* [[23: Performance data on health centers|Use-Case-23]]
+ 
 
 
 ### Reference
