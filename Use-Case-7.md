@@ -8,6 +8,7 @@
 * PCORnet funded outcomes research often relies on NDI for mortality events not captured within the medical system
 * Example: ["Aspirin trial"](http://www.pcori.org/sites/default/files/PCORI-PFA-2015-Winter-Aspirin.pdf):  Optimal
 maintenance dose of aspirin for secondary prevention of coronary artery disease (CAD) 
+* Example: Comparative Effectiveness of Liver Transplant Strategies for End-Stage Liver Disease Patients on Renal Replacement Therapy
 
 ## Value
 * **Value to customer**: Necessary to have complete data to conduct the research.  Mortality events outside of healthcare setting don't always get captured.
@@ -16,6 +17,7 @@ maintenance dose of aspirin for secondary prevention of coronary artery disease 
 
 ## Customer
 * PCORnet CDRN [CAPriCORN](http://www.pcori.org/research-results/2013/chicago-area-patient-centered-outcomes-research-network-capricorn) 
+* [Northwestern Transplant Outcomes Research Collaborative (NUTORC)](http://nutorc.org/site/nutorc-accomplish/grants/)
 * Others involved in conversation
    - Abel Kho at Northwestern University
    - Lesley Curtis at Duke University
