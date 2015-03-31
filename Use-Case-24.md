@@ -16,6 +16,7 @@
 * W2O Group: Communications consulting to healthcare (including hospital systems, insurers, pharma/biotech, medical device, health IT, consumer health)
 
 ## Current data and limitation
+What are the current data sources used to accomplish this and what are their limitations?
 * **Data source:** _____ (?) <-- _Need data sources used, links and their limitations_ 
 * **Challenge:** _______
 
