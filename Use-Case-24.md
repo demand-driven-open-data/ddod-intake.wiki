@@ -5,21 +5,30 @@
 * Solution: https://github.com/demand-driven-open-data/ddod-intake/wiki/Solution-24
 
 ## Description
-* _____
+* In order to relate the academic publications of a physician or other healthcare provider to all the other metadata available through other HHS offerings, it is necessary to have a convenient way to map the Pubmed ID (PMID) number of an article or other NLM author ID back to the physician. This information will help give broader insight into the publications and types of subject areas that a doctor or healthcare provider is involved in.
+
 
 ## Value
-* **Value to customer**: _____
-* **Value to industry**: _____
-* **Value to public**: _____
+* **Value to customer**: _____  (?) <-- _Please provide_
+* **Value to industry/public**: _____ (?) <-- _Please provide_
 
 ## Customer
-* _____
+* W2O Group: Communications consulting to healthcare (including hospital systems, insurers, pharma/biotech, medical device, health IT, consumer health)
 
 ## Current data and limitation
-* **Data source:** _____
+* **Data source:** _____ (?) <-- _Need data sources used, links and their limitations_ 
 * **Challenge:** _______
 
 ## Specifications
-* **Fields:** _______
-* **Update frequency:** _______
-* **Joins between datasets:** _______
+Develop a database that lists a physician or healthcare provider NPI number, and correlates that with a comma delimited list of Pubmed IDs. This list should be generated dynamically from Pubmed, to provide the most up to date information possible.
+
+* **Fields:** 
+   - Pubmed ID
+   - NLM author ID
+   - NPI
+   - Date generated
+   - ___  semantic categorization of subject area  ___
+   - ___  other  ____ (?)
+* **Update frequency:** _______ (?)
+* **Joins between datasets:** _______ (?)
+* **Format:**  CSV download
