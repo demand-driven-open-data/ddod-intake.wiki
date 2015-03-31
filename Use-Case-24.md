@@ -9,8 +9,8 @@
 
 
 ## Value
-* **Value to customer**: _____  (?) <-- _Please provide_
-* **Value to industry/public**: _____ (?) <-- _Please provide_
+* **Value to customer**: W2O Group would use this dataset to combine with existing metadata on each physician to determine research thought leadership, and to determine which other physicians may be research collaborators
+* **Value to industry/public**: Both industry and public ventures would benefit from increased transparency into what research papers are published by each physician, who they are collaborating with, and where their research funding is coming from (visible in the articles linked to in each PMID). 
 
 ## Customer
 * W2O Group: Communications consulting to healthcare (including hospital systems, insurers, pharma/biotech, medical device, health IT, consumer health)
@@ -29,7 +29,6 @@ Develop a database that lists a physician or healthcare provider NPI number, and
    - NPI
    - Date generated
    - ___  semantic categorization of subject area  ___
-   - ___  other  ____ (?)
-* **Update frequency:** _______ (?)
+* **Update frequency:** Monthly
 * **Joins between datasets:** _______ (?)
 * **Format:**  CSV download
