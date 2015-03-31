@@ -28,6 +28,7 @@ This wiki contains the detailed specifications for each of the DDOD [[use cases|
 * [[21: healthcare.gov + NPPES + HPOES provider health plan network status|Use-Case-21]]
 * [[22: National Practitioner Data Bank online lookup tool|Use-Case-22]]
 * [[23: Performance data on health centers|Use-Case-23]]
+* [[24: Mapping of NPI number to PubMed ID|Use-Case-24]]
  
 
 
