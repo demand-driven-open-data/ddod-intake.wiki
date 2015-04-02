@@ -9,8 +9,7 @@
 
 ## Value
 * **Value to customer**: _____
-* **Value to industry**: _____
-* **Value to public**: _____
+* **Value to industry/public**: _____
 
 ## Customer
 * _____
