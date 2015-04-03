@@ -27,8 +27,7 @@
    - Fields provided: Product Type, Event ID, Status, Recalling Firm, City, State, Country, Voluntary/Mandated, Initial Firm Notification of Consignee or Public, Distribution Pattern, Recall Number, Classification, Product Description, Code Info, Code Info (Continued),  Product Quantity, Reason for Recall, Recall Initiation Date, Report Date
 * **Challenges:**
    - Available via OpenFDA API, but the "Beta" disclaimer makes it risky to commercially rely on
-   - OpenFDA provides the same fields as the 
-   - Enforcement Report (both downloadable CSV and via OpenFDA) lack links to the Recall database
+   - OpenFDA provides the same fields as the Enforcement Report (downloadable CSV), but lacks links to the Recall database
 
 ### Data source #2
 * **Data source:** [Medical Device Recalls](http://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfRES/res.cfm) database (search & scrape via HTML)
