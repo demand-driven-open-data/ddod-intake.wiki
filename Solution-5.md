@@ -8,8 +8,7 @@
 
 
 ## Short Term Solution
-
-* FOIA requests
+* [](#foia-short-term)FOIA requests
    - Be specific in FOIA requests, including fields requested, format, time range
       - See list of all available fields on [Medical Device Registration and Listing website](http://www.fda.gov/MedicalDevices/DeviceRegulationandGuidance/HowtoMarketYourDevice/RegistrationandListing/ucm134495.htm) or [spreadsheet of API fields being considered for release](https://docs.google.com/spreadsheets/d/117j75ihkLBjnt0eOUddqHGPT8wHdAszF6hroRTq5RJo) 
       - Note that company confidential fields may be withheld due to regulatory constraints.  For example: contract manufacturer, sterilizer and foreign private label distributors.
