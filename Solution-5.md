@@ -1,5 +1,6 @@
-
+## Solution summary
 * Title: Consolidated registry of marketed medical devices
+* Use case: https://github.com/demand-driven-open-data/ddod-intake/wiki/Use-Case-5
 * Issue: Need a consolidated, consistent source of marketed device listings, including
     - Data from: PMA, 510(k), R&L (Registration and Listing datasets)
     - Identifying fields: FEI, UDI, 510(k) #, PMA #
