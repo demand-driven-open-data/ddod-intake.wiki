@@ -24,6 +24,7 @@
 
 ### Data source #1
 * **Data source:** [Enforcement Reports](http://www.fda.gov/Safety/Recalls/EnforcementReports/default.htm) (weekly, incremental, XML feed)
+   - Fields provided: Product Type, Event ID, Status, Recalling Firm, City, State, Country, Voluntary/Mandated, Initial Firm Notification of Consignee or Public, Distribution Pattern, Recall Number, Classification, Product Description, Code Info, Code Info (Continued),  Product Quantity, Reason for Recall, Recall Initiation Date, Report Date
 * **Challenges:**
    - Available via OpenFDA API, but the "Beta" disclaimer makes it risky to commercially rely on
    - OpenFDA provides the same fields as the 
