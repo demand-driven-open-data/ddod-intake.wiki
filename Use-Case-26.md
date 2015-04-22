@@ -1,11 +1,11 @@
 ## Use case summary
 * Title: Analyze drug cost trends from filled Medicare Pard D prescriptions
 * Work item: https://github.com/demand-driven-open-data/ddod-intake/issues/26
-* Activity log: [DDOD activity log for use case](https://docs.google.com/spreadsheets/d/1acv8kB-HTtMxvuM7HPtMrNx6vIqjpWvjeAUCRoVS_-4/gviz/tq?gid=0&pli=1&tqx=out:html&tq=SELECT B, D, E, F where A=26)
+* Activity log: [DDOD activity log for use case](https://docs.google.com/spreadsheets/d/1acv8kB-HTtMxvuM7HPtMrNx6vIqjpWvjeAUCRoVS_-4/gviz/tq?gid=0&pli=1&tqx=out:html&tq=SELECT B, D, E, F where A=26 ORDER BY B)
 * Solution: https://github.com/demand-driven-open-data/ddod-intake/wiki/Solution-26
 
 ## Description
- * Needs access to [Part D Drug Event File (PDE)](http://www.resdac.org/cms-data/files/pde)
+ * Needs access to [Part D Drug Event File (PDE)](http://www.resdac.org/cms-data/files/pde) for cost transparency to pharmacies and patients
    - The PDE data contain prescription drug costs and payment data that enable CMS to make payments to the plans and otherwise administer the Part D benefit.  When a beneficiary fills a prescription under Medicare Part D, a prescription drug plan sponsor must submit a record to CMS.  The PDE data are not the same as individual drug claim transactions but are extracts using CMS-defined standard fields.
 
 ## Value
@@ -25,5 +25,6 @@
    - encrypted event #
    - encrypted beneficiary ID
    - 9 cost/payment fields
+   - "drug costs and payment data and DIR fees charged to the pharmacy"
 * **Update frequency:** (TBD, as frequently as possible)
 
