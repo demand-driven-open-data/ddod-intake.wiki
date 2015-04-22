@@ -29,7 +29,8 @@ This wiki contains the detailed specifications for each of the DDOD [[use cases|
 * [[22: National Practitioner Data Bank online lookup tool|Use-Case-22]]
 * [[23: Performance data on health centers|Use-Case-23]]
 * [[24: Mapping of NPI number to PubMed ID|Use-Case-24]]
- 
+* [[25: History for structured product labels|Use-Case-25]]
+* [[26: Analyze drug cost trends from Medicare Part D|Use-Case-26]] 
 
 
 ### Reference
