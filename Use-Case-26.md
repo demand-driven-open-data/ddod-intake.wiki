@@ -13,8 +13,8 @@
 * **Value to industry/public**: Multiple companies are looking how to better manage costs
 
 ## Customer
-* rxData (Github [@rxdata](https://github.com/rxdata))
-* iMedicare (Github [@imedicare](https://github.com/imedicare))
+* [rxData](http://www.rxdata.net/) (Github [@rxdata](https://github.com/rxdata)): Comprehensive, on-demand access to pharmaceutical pricing
+* [iMedicare](https://imedicare.com/) (Github [@imedicare](https://github.com/imedicare)): Helps pharmacists acquire and retain customers, while saving them money
 
 ## Current data and limitation
 * **Data source:** None
