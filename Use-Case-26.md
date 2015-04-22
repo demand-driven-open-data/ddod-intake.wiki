@@ -1,24 +1,29 @@
 ## Use case summary
 * Title: Analyze drug cost trends from filled Medicare Pard D prescriptions
-* Work item: https://github.com/demand-driven-open-data/ddod-intake/issues/#
-* Activity log: [DDOD activity log for use case](https://docs.google.com/spreadsheets/d/1acv8kB-HTtMxvuM7HPtMrNx6vIqjpWvjeAUCRoVS_-4/gviz/tq?gid=0&pli=1&tqx=out:html&tq=SELECT B, D, E, F where A=#)
-* Solution: https://github.com/demand-driven-open-data/ddod-intake/wiki/Solution-#
+* Work item: https://github.com/demand-driven-open-data/ddod-intake/issues/26
+* Activity log: [DDOD activity log for use case](https://docs.google.com/spreadsheets/d/1acv8kB-HTtMxvuM7HPtMrNx6vIqjpWvjeAUCRoVS_-4/gviz/tq?gid=0&pli=1&tqx=out:html&tq=SELECT B, D, E, F where A=26)
+* Solution: https://github.com/demand-driven-open-data/ddod-intake/wiki/Solution-26
 
 ## Description
-* _____
+ * Needs access to [Part D Drug Event File (PDE)](http://www.resdac.org/cms-data/files/pde)
+   - The PDE data contain prescription drug costs and payment data that enable CMS to make payments to the plans and otherwise administer the Part D benefit.  When a beneficiary fills a prescription under Medicare Part D, a prescription drug plan sponsor must submit a record to CMS.  The PDE data are not the same as individual drug claim transactions but are extracts using CMS-defined standard fields.
 
 ## Value
-* **Value to customer**: _____
-* **Value to industry/public**: _____
+* **Value to customer**: Central to operations for drug cost comparisons for use by pharmacists and consumers
+* **Value to industry/public**: Multiple companies are looking how to better manage costs
 
 ## Customer
-* _____
+* rxData (Github [@rxdata](https://github.com/rxdata))
+* iMedicare (Github [@imedicare](https://github.com/imedicare))
 
 ## Current data and limitation
-* **Data source:** _____
-* **Challenge:** _______
+* **Data source:** None
+* **Challenge:** Need help navigating ResDAC
 
 ## Specifications
-* **Fields:** _______
-* **Update frequency:** _______
-* **Joins between datasets:** _______
+* **Fields:** 
+   - encrypted event #
+   - encrypted beneficiary ID
+   - 9 cost/payment fields
+* **Update frequency:** (TBD, as frequently as possible)
+
