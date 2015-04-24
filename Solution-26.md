@@ -15,3 +15,16 @@
       1.  allow data entrepreneurs to develop and create software and applications that may eventually be applied to actual CMS claims data;
       2. train researchers on the use and complexity of conducting analyses with CMS claims data prior to initiating the process to obtain access to actual CMS data; and,
       3. support safe data mining innovations that may reveal unanticipated knowledge gains while preserving beneficiary privacy.
+
+
+
+## Potential workaround for for-profits
+* While ResDAC users must be [non-profit researchers](http://www.resdac.org/about-resdac), it's possible for for-profit companies to fund this research.  
+   * In such a case, the principal investigator will sign the Executive Summary (["for-profit funder letter"]((http://www.resdac.org/cms-data/request/materials/profit-funding))) to attest that the funder will not be involved with the research and will only receive final results. CMS has developed specific language for this letter and the language in this letter cannot be modified.
+  * ResDAC assists with the following Medicare and Medicaid-related data tasks:
+     1. Understanding and interpreting Medicare and Medicaid program policies and coverage
+     * Learning about the strengths, weaknesses, and applications of Medicare and Medicaid data
+     * Understanding the creation of CMS's administrative data files and claims processing
+     * Reviewing the methods of cohort identification and file specifications
+     * Generating cost estimates and invoices for CMS data
+     * Preparing a request for CMS data 
