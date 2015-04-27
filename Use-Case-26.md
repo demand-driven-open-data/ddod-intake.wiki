@@ -17,8 +17,14 @@
 * [iMedicare](https://imedicare.com/) (Github [@imedicare](https://github.com/imedicare)): Helps pharmacists acquire and retain customers, while saving them money
 
 ## Current data and limitation
-* **Data source:** None
-* **Challenge:** Need help navigating ResDAC
+* **Data source:** Data resides in ResDAC, specifically CCW 
+* **Challenge:** 
+   - ResDAC is limited to non-profit research
+   - ResDAC says to expect 3-4 month delay for request fulfillment, too late for these purposes.  Customer reports that data they obtained 
+   - ResDAC data is refreshed monthly, not frequently enough for these purposes
+   - Potentially incomplete datasets:
+
+      > "It is released monthly but often with data far longer than a month ago. It misses certain drugs and plans, or formularies can be incorrect. I can come up with some specific examples from the past."
 
 ## Specifications
 * **Fields:** 
@@ -26,5 +32,6 @@
    - encrypted beneficiary ID
    - 9 cost/payment fields
    - "drug costs and payment data and DIR fees charged to the pharmacy"
-* **Update frequency:** (TBD, as frequently as possible)
+* **Update frequency:**
+   - At least bi-weekly, ideally weekly
 
