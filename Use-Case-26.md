@@ -34,4 +34,5 @@
    - "drug costs and payment data and DIR fees charged to the pharmacy"
 * **Update frequency:**
    - At least bi-weekly, ideally weekly
-
+* **Lag time:**
+   - No older than one refresh period.  But ideally, no older than the date of refresh.  
