@@ -1,8 +1,23 @@
 ## Data availability
 ### Via ResDAC
 * Part D Event data can be accessed through ResDAC's [CCW](https://www.ccwdata.org) (Chronic Condition Warehouse)
-
+* Limitation: Data is refreshed annually and there's a year lag time.  (For example, 2014 data will not be available until end of 2015.)  -- Based on conversation with ResDAC
 * The fields available are: https://www.ccwdata.org/cs/groups/public/documents/datadictionary/data_dict_pde.xls
+
+### Monthly/Quarterly Formulary, Pharmacy, Pricing files 
+* [Prescription drug files](http://www.cms.gov/Research-Statistics-Data-and-Systems/Files-for-Order/NonIdentifiableDataFiles/PrescriptionDrugPlanFormularyPharmacyNetworkandPricingInformationFiles.html) are made available monthly and quarterly by CMS for purchase.  
+* Potentially relevant files:
+   * Formulary File - Formulary details for each plan including NDCs, Tier Level, and indicators for Step Therapy, Quantity Limits, and Prior Authorization.
+   * Beneficiary Cost File - Plan level cost sharing details for preferred, non-preferred and mail order network pharmacies.
+   * Pharmacy Network File - NABP numbers for each network pharmacy including preferred, retail, and mail order indicators.
+   * Pricing File - Included in the quarterly file, plan level average monthly costs for formulary Part D drugs.
+* Limitations:
+   * Not readily available.  Must fill out [request form](http://www.cms.gov/Research-Statistics-Data-and-Systems/Files-for-Order/NonIdentifiableDataFiles/Downloads/PUFOrderFormWorksheet.zip). 
+   * Inconvenient format: CD ROM, instead of online.  Also adds lag time.
+   * Not free. 
+      * "Monthly - Prescription Drug Plan Formulary and Pharmacy Network Files":  $250.00 per month  
+      * "Quarterly - Prescription Drug Plan Formulary, Pharmacy Network, and Pricing Information":  $750.00 per quarter
+ 
 
 ### Public use files
 * For 2008: Basic Stand Alone (BSA) Prescription Drug Events (PDE) Public Use File (PUF) http://www.cms.gov/Research-Statistics-Data-and-Systems/Statistics-Trends-and-Reports/BSAPUFS/BSA_PDE_PUF.html
