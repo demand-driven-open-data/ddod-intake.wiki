@@ -35,10 +35,3 @@ maintenance dose of aspirin for secondary prevention of coronary artery disease 
 * **Latency:** 60-90 day lag maximum
 * **Linking:** Need ability to link to EHR records on name, birthdate, gender
 * **Challenges:** A previous project -- FDA Mini-Sentinel --  has found obtaining NDI data to be a lengthy and expensive process. 
-
-
-## Associated issues
-https://github.com/demand-driven-open-data/ddod-intake/issues/7
-
-## Activity log
-* [DDOD activity log for use case #7](https://docs.google.com/spreadsheets/d/1acv8kB-HTtMxvuM7HPtMrNx6vIqjpWvjeAUCRoVS_-4/gviz/tq?gid=0&pli=1&tqx=out:html&tq=SELECT+B,%20C,%20D,%20E,%20F%20where%20A%3E7)
