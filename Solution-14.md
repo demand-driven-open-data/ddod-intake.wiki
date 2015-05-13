@@ -1,4 +1,18 @@
 
+---
+<br />
+<br />
+# This wiki has been moved to http://hhs.ddod.us/wiki/Use_Case_14 
+
+**Make changes only at the new wiki location.  Any changes made here will be lost when the wiki is archived.**
+<br />
+<br />
+<br />
+<br />
+
+---
+
+
 ### Identified issues
 * The data in NPPES is outdated.  But CMS doesn't require that it be updated and providers typically don't have enough incentive to update it.
 * The current NPPES security implementation makes it difficult for providers' office staff to update the database.  It would be efficient for an office staff member to be able to update multiple providers at a time.
