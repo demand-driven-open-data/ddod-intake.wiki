@@ -1,3 +1,17 @@
+
+---
+<br />
+<br />
+# This wiki has been moved to http://hhs.ddod.us
+
+**Make changes only at the new wiki location.  Any changes made here will be lost when the wiki is archived.**
+<br />
+<br />
+<br />
+<br />
+
+---
+
 ## Use case summary
 * Title: De-identified claims data to analyze referral patterns and out-of-network patient leakage impact
 * Work item: https://github.com/demand-driven-open-data/ddod-intake/issues/19
